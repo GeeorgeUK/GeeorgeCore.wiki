@@ -1,6 +1,6 @@
 ## GeeorgeCore
 
-| Command  | Permission Node(s) | Description |
+| Player Command | Permission Node(s) | Description |
 |:-----:|:-----:|:-----:|
 | `/help [page]` | `geeorge.core.help` | Shows a list of commands and their usage
 | | `geeorge.core.help.permissions` | Shows the permission node alongside the command
