@@ -1,4 +1,4 @@
 ## Site Map:
 
 * [Home](Home)
-* [Permissions](Permissions)
+* [Permissions](Commands and Permissions)
