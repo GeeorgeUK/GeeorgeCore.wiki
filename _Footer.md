@@ -1,5 +1,4 @@
 ## Site Map:
 
-[Permissions]
-[Commands]
-[Modules]
+* [Home](Home)
+* [Permissions](Permissions)
